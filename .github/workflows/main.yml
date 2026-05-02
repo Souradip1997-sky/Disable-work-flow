@@ -1,0 +1,13 @@
+name: Dsiable WorkFlow Video
+
+on:
+  push:
+    branches: [ main ]
+
+ jobs:
+  disable:
+   runs-on: ubuntu-Latest
+
+   steps:
+    - name: Souradip
+      run: echo "Disable the work flow"
